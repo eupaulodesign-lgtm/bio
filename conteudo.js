@@ -1,42 +1,36 @@
 const bio = {
-  "marca": "kanon",
-  "categoria": "AGÊNCIA DIGITAL",
-  "nome": "Agência Kanon",
+  "marca": "paulo pereira",
+  "categoria": "DESIGNER GRÁFICO",
+  "nome": "Paulo Pereira",
   "especialidade": "Design digital · Sites e redes sociais",
-  "foto": "https://agenciakanon.com.br/wp-content/uploads/2025/08/Ativo-2-min-1024x403.png",
+  "foto": "perfil.png",
   "status": "AGENDA ABERTA PARA NOVOS PROJETOS",
-  "titulo": "Explodimos o comum.",
-  "destaque": "Construímos o extraordinário.",
-  "apresentacao": "Criamos sites, landing pages e conteúdo para redes sociais. Conheça alguns dos nossos trabalhos e fale com a equipe da Kanon.",
+  "titulo": "Marcas fortes",
+  "destaque": "não acontecem por acaso.",
+  "apresentacao": "Há mais de 8 anos, crio branding, identidade visual, sites e landing pages para negócios que precisam parecer na internet tão bons quanto já são.",
   "links": [
     {
-      "titulo": "Solicitar orçamento",
-      "descricao": "Conte sua ideia pelo WhatsApp.",
+      "titulo": "Entrar em contato",
+      "descricao": "Fale comigo direto pelo WhatsApp.",
       "url": "https://wa.me/5511920962970?text=Ol%C3%A1%2C%20vim%20pela%20bio%20da%20Kanon%20e%20quero%20conversar%20sobre%20um%20projeto.",
       "icone": "fab fa-whatsapp"
     },
     {
-      "titulo": "Projetos recentes",
-      "descricao": "Veja uma seleção dos nossos trabalhos.",
+      "titulo": "Portfólio",
+      "descricao": "Identidade visual, sites, landing pages e redes sociais",
       "url": "#projetos",
       "icone": "fas fa-th-large"
     },
     {
-      "titulo": "Portfólio no Behance",
-      "descricao": "Explore os projetos completos.",
-      "url": "https://www.behance.net/agenciakanon",
-      "icone": "fab fa-behance"
-    },
-    {
       "titulo": "Instagram",
-      "descricao": "Acompanhe os bastidores da Kanon.",
-      "url": "https://instagram.com/assessoriakanon",
+      "descricao": "@eupaulodesign - bastidores, projetos e novidades.",
+      "url": "https://instagram.com/eupaulodesign",
       "icone": "fab fa-instagram"
     },
     {
-      "titulo": "Site da Kanon",
-      "descricao": "Conheça a agência e nossos serviços.",
-      "url": "https://agenciakanon.com.br/",
+      "titulo": "LinkedIn",
+      "descricao": "Trajetória, experiência e recomendações.",
+      "url": "https://www.linkedin.com/in/paulo-pereira-b31247160/",
       "icone": "fas fa-globe"
     }
   ],
@@ -98,7 +92,7 @@ const bio = {
       "capa": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/6f6324222355743.Y3JvcCw4NjUsNjc3LDMxNyww.png"
     }
   ],
-  "rodape": "Tem um projeto em mente? Vamos conversar sobre ele.",
+  "rodape": "Branding estratégico e design para negócios que dependem de clientes.",
   "site": "https://agenciakanon.com.br/",
   "contato": "https://wa.me/5511920962970?text=Ol%C3%A1%2C%20vim%20pela%20bio%20da%20Kanon%20e%20quero%20conversar%20sobre%20um%20projeto."
 };
