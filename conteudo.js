@@ -3,7 +3,7 @@ const bio = {
   "categoria": "DESIGNER GRÁFICO",
   "nome": "Paulo Pereira",
   "especialidade": "Design digital · Sites e redes sociais",
-  "foto": "perfil.png",
+  "foto": "perfil.png.png",
   "status": "AGENDA ABERTA PARA NOVOS PROJETOS",
   "titulo": "Marcas fortes",
   "destaque": "não acontecem por acaso.",
